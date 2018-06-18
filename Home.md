@@ -1,10 +1,10 @@
-Welcome to the Jsundials wiki!
+Welcome to the **Jsundials** wiki!
 
-The Jsundials project aims at facilitate the use of the [sundials libraries](https://computation.llnl.gov/projects/sundials) to the Java developers. 
+The **Jsundials** project aims at facilitate the use of the [sundials libraries](https://computation.llnl.gov/projects/sundials) to the Java developers. 
 
 The Sundials suite is a collection of solvers of Ordinary Differential Equations (ODE) and Differential Algebraic Equations (DAE) written in C. 
 
-The Jsundials project was born when we designed an extension of the tool ERODE ([git](https://github.com/IMTAltiStudiLucca/ERODE) , [distribution](http://sysma.imtlucca.it/tools/erode/)) , originally designed for the evaluation and reduction of systems of ODEs ERODE now supports the evaluation and reduction of systems of semi-explicit DAEs. 
+The Jsundials project was born when we designed an extension of the tool **ERODE** ([git](https://github.com/IMTAltiStudiLucca/ERODE) , [distribution](http://sysma.imtlucca.it/tools/erode/)) , originally designed for the evaluation and reduction of systems of ODEs ERODE now supports the evaluation and reduction of systems of semi-explicit DAEs. 
 
 The tool is written in Java and we decided to integrate two sundials solvers: **CVODE** for the evaluation of ODEs and **IDA** for the evaluation of DAEs.
 
